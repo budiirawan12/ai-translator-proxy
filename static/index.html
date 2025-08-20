@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Translator (Proxy)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌐 AI Translator</h1>
+    <p>Terjemahan via server proxy (API key aman).</p>
+
+    <label for="direction">Arah Terjemahan</label>
+    <select id="direction">
+      <option value="id-en">Indonesia ➜ English</option>
+      <option value="en-id">English ➜ Indonesia</option>
+    </select>
+
+    <label for="inputText">Teks</label>
+    <textarea id="inputText" placeholder="Tulis teks di sini..."></textarea>
+
+    <button id="btn">Terjemahkan</button>
+
+    <h3>Hasil</h3>
+    <div id="result"></div>
+    <pre id="debug"></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
